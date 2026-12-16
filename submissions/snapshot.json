@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:30:02Z",
+  "generated_at": "2026-12-16T05:34:37Z",
   "installation_id": "bb8dfd5d-4f16-4e2e-8b89-dc04c62e722d",
   "integrity_flags": [],
-  "log_head_hash": "9098c833e0e224c8db10a7ac987e3110cea9940c5ddd09d5dc4c8fae648119b3",
-  "log_head_seq": 5,
-  "previous_commit": "25dd964857ce5c0e401dda5c6723c06268a74eec",
-  "previous_snapshot_hash": "d4bf9da5b7ef6ba858a4e9bff7f5173a48a9e87753b6e3b006d38d251a3ac365",
+  "log_head_hash": "0f9fe37ec0dc9079635c2822d377b079652d6caea3b2c3cfbbc966aa05b148c2",
+  "log_head_seq": 7,
+  "previous_commit": "1a38d5d46d5f016651c70eaa27c794f60dd1cf0d",
+  "previous_snapshot_hash": "6f66d1c633d836013b80f78b5389e35d96d23710f5cff980afed4981cc0e8836",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "822ae0cf-7f17-4c73-bc2c-7824dc17a6c9",
+  "snapshot_id": "e45f1593-330c-46c2-85ef-84f21da47d7f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -44,9 +44,12 @@
           },
           {
             "activity_id": "m1-contains-duplicate",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-doubling",
@@ -59,8 +62,11 @@
           },
           {
             "activity_id": "m1-fix-duplicate",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 0
+            },
             "passed": false
           },
           {
@@ -109,7 +115,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -563,7 +569,9 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 32
+    "xp_total": 40
   },
-  "work_files": []
+  "work_files": [
+    "work/m1-big-o-hashing/m1-contains-duplicate.py"
+  ]
 }
